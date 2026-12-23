@@ -7,6 +7,26 @@
     <meta name="description" content="Ласкаво просимо на сайт Сині шишкі!">
 <img class="shishki" src="shishki.png" alt="Сині шишкі">
     <style>
+        .shishki {
+    width: 300px;
+    max-width: 90%;
+    border-radius: 25px;
+    margin: 25px auto;
+    display: block;
+    animation: appear 1.5s ease-out;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
         body {
             margin: 0;
             background: #0f172a;
